@@ -1,6 +1,6 @@
 # Task Manager
 
-A text-file task list with add, remove, view, save and load actions.
+A text-file task list with add, remove, view, save and load actions. 
 
 From the repository root:
 
